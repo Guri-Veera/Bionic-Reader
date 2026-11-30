@@ -24,3 +24,18 @@ dependencyResolutionManagement {
 
 rootProject.name = "Bionic Reader"
 include(":app")
+include(":core:bionic")
+include(":core:content")
+include(":core:pdf")
+include(":core:ocr")
+include(":core:tts")
+include(":core:model")
+include(":data")
+include(":ui:theme")
+include(":ui:components")
+include(":feature:reader")
+include(":feature:browser")
+include(":feature:library")
+include(":feature:settings")
+include(":feature:onboarding")
+include(":feature:overlay")
