@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Allows BionicReader to read visible text on your screen when you tap Read Screen in the floating bubble.</string>
+</resources>
